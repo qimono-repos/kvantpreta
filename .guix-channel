@@ -1,0 +1,5 @@
+;; Guix channel metadata for kvantpreta
+
+(channel
+  (version 0)
+  (directory ".guix/modules"))
